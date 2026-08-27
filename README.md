@@ -28,7 +28,7 @@ Classify movie reviews as **Positive** or **Negative** using deep learning and m
 | TF-IDF + LogisticRegression  | Baseline | ~89% |
 | Bidirectional LSTM | Deep Learning | ~86,9% | 
 
-> Replace with your actual results after running the notebooks.
+
 
 ---
 
